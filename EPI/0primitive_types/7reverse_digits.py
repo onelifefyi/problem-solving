@@ -6,7 +6,8 @@
 
 def reverse(x):
     res = 0
-    is_neg = True if x < 0 else False
+    # is_neg = True if x < 0 else False
+    is_neg = x < 0
     if is_neg: x = x * -1
     while x:
         res *= 10
