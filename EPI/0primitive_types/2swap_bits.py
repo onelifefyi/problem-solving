@@ -11,6 +11,11 @@
 def swap_bits(x, i, j):
     ith_bit_set = (x & (1 << i)) != 0
     jth_bit_set = (x & (1 << j)) != 0
+
+    # can do the below by creating mask as well
+    # mask = (1 << i) | (1 << j)
+    # then xor with mask 
+    # x = x ^ mask
     if ith_bit_set != jth_bit_set:
         x = x ^ (1 << i)
         x = x ^ (1 << j)
