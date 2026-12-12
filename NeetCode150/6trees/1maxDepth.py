@@ -11,11 +11,17 @@ class TreeNode:
         self.left = left
         self.right = right
 
+# class Solution:
+#     def maxDepth(self, root) -> int:
+#         return self.dfs(root, 0)
+
+#     def dfs(self, root, height) -> int:
+#         if not root: return height
+#         height += 1
+#         return max(self.dfs(root.left, height), self.dfs(root.right, height))
+
+# more elegant
 class Solution:
     def maxDepth(self, root) -> int:
-        return self.dfs(root, 0)
-
-    def dfs(self, root, height) -> int:
-        if not root: return height
-        height += 1
-        return max(self.dfs(root.left, height), self.dfs(root.right, height))
+        if not root: return 0
+        return 1 + max(self.maxDepth(root.left), self.maxDepth(root.right))
