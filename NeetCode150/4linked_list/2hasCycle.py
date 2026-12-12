@@ -13,9 +13,19 @@ class ListNode:
         self.val = x
         self.next = None
 
+    # def hasCycle(self, head):
+    #     if not head or not head.next: return False
+    #     slow, fast = head, head
+    #     while fast.next and fast.next.next:
+    #         slow = slow.next
+    #         fast = fast.next.next
+    #         if slow == fast: return True
+    #     return False
+
+    # better implementation, same algo
     def hasCycle(self, head):
         slow, fast = head, head
-        while fast.next and fast.next.next:
+        while fast and fast.next:
             slow = slow.next
             fast = fast.next.next
             if slow == fast: return True
