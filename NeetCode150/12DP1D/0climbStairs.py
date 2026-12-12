@@ -25,6 +25,7 @@
 #     return arr[-1]
 
 # best approach requires just variables, as we don't need the entire history
+# time O(n) | space O(1)
 def climbStairs(n):
     if n <= 2:
         return n
