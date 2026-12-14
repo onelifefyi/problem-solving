@@ -1,7 +1,7 @@
 # https://leetcode.com/problems/valid-parentheses/
 
 # approach:
-# first map the corrosponding opening and closing bracket using dict
+# first map the corresponding opening and closing bracket using dict
 # have a stack, keep inserting each time an opening bracket is seen
 # whenever a closing bracket appears, pop from stack
 
